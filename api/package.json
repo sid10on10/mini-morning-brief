@@ -1,0 +1,5 @@
+{ "name": "api", "private": true, "type": "module",
+  "scripts": { "start": "tsx src/server.ts", "test": "tsx --test src/brief.test.ts", "typecheck": "tsc --noEmit",
+    "migrate": "node-pg-migrate up -m ../db/migrations" },
+  "dependencies": { "cors": "2.8.5", "express": "4.21.2", "pg": "8.13.1", "node-pg-migrate": "7.9.0", "tsx": "4.19.2" },
+  "devDependencies": { "typescript": "5.6.3", "@types/node": "22.10.0", "@types/express": "4.17.21", "@types/cors": "2.8.17", "@types/pg": "8.11.10" } }

@@ -1,0 +1,12 @@
+:root { font-family: "IBM Plex Sans", system-ui, sans-serif; color: #17202a; background: #f3f5f7; font-variant-numeric: tabular-nums; }
+body { margin: 0; } main { max-width: 960px; margin: auto; padding: 16px; }
+nav { display: flex; gap: 16px; } a { color: #1d4ed8; } a[aria-current="true"] { font-weight: 700; }
+.cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); }
+article { background: #fff; padding: 16px; border-top: 4px solid #cbd5e1; }
+article h3 { margin: 0; } small { display: block; color: #5b6775; }
+article.critical { border-color: #b91c1c; } article.caution { border-color: #b45309; } article.info { border-color: #1d4ed8; }
+dl { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; } dd { margin: 0; text-align: right; }
+.flag { display: inline-block; margin: 0 6px 6px 0; padding: 4px 8px; color: #fff; font-size: .85rem; }
+.flag.critical { background: #b91c1c; } .flag.caution { background: #b45309; } .flag.info { background: #1d4ed8; }
+.list { list-style: none; padding: 0; } .list li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #cbd5e1; }
+button { min-height: 44px; min-width: 88px; }
